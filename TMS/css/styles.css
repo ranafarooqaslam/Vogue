@@ -1,0 +1,58 @@
+/* CSS Document */
+
+body
+{
+background-image:url(../images/bk.jpg);
+background-repeat:repeat;
+margin:0px;
+margin-top:50px;
+font-family: Lato,helvetica,arial,sans-serif!important;
+}
+
+type
+{
+font-family: Lato,helvetica,arial,sans-serif!important;
+}
+
+.txt_class
+{
+width:100px;
+height:25px;
+font-family: Lato,helvetica,arial,sans-serif!important;
+font-size:18px;
+}
+
+#MainDiv
+{
+background:#FFFFFF;
+width:1000px;
+height:1100px;
+margin-left:auto;
+margin-right:auto;
+}
+
+#logo
+{
+width:500px;
+height:100px;
+margin-left:250px;
+margin-top:50px;
+float:left;
+
+}
+
+#FormBody
+{
+	position:relative;
+	float:left;
+	width:800px;
+	margin-left:100px;
+	margin-top:50px;
+	height:800px;
+	font-family: Lato,helvetica,arial,sans-serif!important;
+	font-size:18px;
+}
+
+#formDetail
+{
+padding-left:50px;}
