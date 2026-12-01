@@ -609,6 +609,8 @@ namespace BusinessLayer.Reports {
             
             private global::System.Data.DataColumn columnProductName;
             
+            private global::System.Data.DataColumn columnBillDate;
+            
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
             public dtOrderCountDataTable() {
@@ -668,6 +670,14 @@ namespace BusinessLayer.Reports {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
+            public global::System.Data.DataColumn BillDateColumn {
+                get {
+                    return this.columnBillDate;
+                }
+            }
+            
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+            [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
             [global::System.ComponentModel.Browsable(false)]
             public int Count {
                 get {
@@ -703,12 +713,13 @@ namespace BusinessLayer.Reports {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
-            public dtOrderCountRow AdddtOrderCountRow(string ManualOrderNo, decimal Quantity, string ProductName) {
+            public dtOrderCountRow AdddtOrderCountRow(string ManualOrderNo, decimal Quantity, string ProductName, string BillDate) {
                 dtOrderCountRow rowdtOrderCountRow = ((dtOrderCountRow)(this.NewRow()));
                 object[] columnValuesArray = new object[] {
                         ManualOrderNo,
                         Quantity,
-                        ProductName};
+                        ProductName,
+                        BillDate};
                 rowdtOrderCountRow.ItemArray = columnValuesArray;
                 this.Rows.Add(rowdtOrderCountRow);
                 return rowdtOrderCountRow;
@@ -734,6 +745,7 @@ namespace BusinessLayer.Reports {
                 this.columnManualOrderNo = base.Columns["ManualOrderNo"];
                 this.columnQuantity = base.Columns["Quantity"];
                 this.columnProductName = base.Columns["ProductName"];
+                this.columnBillDate = base.Columns["BillDate"];
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -745,8 +757,11 @@ namespace BusinessLayer.Reports {
                 base.Columns.Add(this.columnQuantity);
                 this.columnProductName = new global::System.Data.DataColumn("ProductName", typeof(string), null, global::System.Data.MappingType.Element);
                 base.Columns.Add(this.columnProductName);
+                this.columnBillDate = new global::System.Data.DataColumn("BillDate", typeof(string), null, global::System.Data.MappingType.Element);
+                base.Columns.Add(this.columnBillDate);
                 this.columnManualOrderNo.MaxLength = 25;
                 this.columnProductName.MaxLength = 255;
+                this.columnBillDate.MaxLength = 25;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -1064,6 +1079,22 @@ namespace BusinessLayer.Reports {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
+            public string BillDate {
+                get {
+                    try {
+                        return ((string)(this[this.tabledtOrderCount.BillDateColumn]));
+                    }
+                    catch (global::System.InvalidCastException e) {
+                        throw new global::System.Data.StrongTypingException("The value for column \'BillDate\' in table \'dtOrderCount\' is DBNull.", e);
+                    }
+                }
+                set {
+                    this[this.tabledtOrderCount.BillDateColumn] = value;
+                }
+            }
+            
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+            [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
             public bool IsManualOrderNoNull() {
                 return this.IsNull(this.tabledtOrderCount.ManualOrderNoColumn);
             }
@@ -1096,6 +1127,18 @@ namespace BusinessLayer.Reports {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
             public void SetProductNameNull() {
                 this[this.tabledtOrderCount.ProductNameColumn] = global::System.Convert.DBNull;
+            }
+            
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+            [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
+            public bool IsBillDateNull() {
+                return this.IsNull(this.tabledtOrderCount.BillDateColumn);
+            }
+            
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+            [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "4.0.0.0")]
+            public void SetBillDateNull() {
+                this[this.tabledtOrderCount.BillDateColumn] = global::System.Convert.DBNull;
             }
         }
         
